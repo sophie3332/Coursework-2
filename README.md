@@ -1,12 +1,9 @@
-# COMP3011 Coursework 2 — Search Engine Tool
+# COMP3011 Coursework 2
 
-A small, self-contained search tool that crawls
+A self-contained search tool that crawls
 [`quotes.toscrape.com`](https://quotes.toscrape.com/), builds an
 **inverted index** of every word on every page, and answers
 single- and multi-word queries from a command-line shell.
-
-Built for the *Web Services and Web Data* (COMP3011) module at the
-University of Leeds.
 
 ## Project overview
 
@@ -20,7 +17,7 @@ tested in isolation:
 | `src/search.py` | Thin facade over the index — boolean-AND multi-word search and pretty-printed postings. |
 | `src/main.py` | The interactive shell exposing `build`, `load`, `print`, and `find`. |
 
-### How the index is structured
+### Index Structure
 
 ```text
 inverted_index = {
